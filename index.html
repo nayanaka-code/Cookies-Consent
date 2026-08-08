@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gravitas+One&family=Happy+Monkey&family=Orbitron:wght@400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Storm&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookies-Consent</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <main>
+        <section class="main-section">
+            <h1 class="main-Heading">Learning to code? This is the most important thing you will ever read!</h1>
+
+            <ul class="main-list-item">
+                <li class="main-list-item-1">💰 Land a job with a 6 figure salary</li>
+                <li class="main-list-item-2">💻 Master JavaScript in 3 hours</li>
+                <li class="main-list-item-3">⚛️ Learn React in 10 minutes</li>
+                <li class="main-list-item-4">☕ Be a NodeJS Dev by lunchtime</li>
+            </ul>
+
+            <h2 class="main-sub-heading">My subliminal learning technique worked for Mark Zuckerberg and Albert
+                Einstein, and it can work for
+                you!</h2>
+            <img class="main-img" src="./images/bugatti.jpg" alt="Stay someone in the car on streat">
+            <p class="main-paragraph">Want a great job in tech? Want a six-figure salary? Then you have come to the
+                right place. I am going to
+                tell you all you need to know to get all of that and much more, without you lifting a finger. You can
+                learn passively. Just sit back, close your eyes, and let the sound of my voice make the code sink deep
+                into your brain.</p>
+        </section>
+    </main>
+
+    <div class="modal" id="modal">
+        <div class="modal-close-btn-container">
+            <button class="modal-close-btn" disabled>X</button>
+        </div>
+        <div class="modal-content" id="modal-content">
+            <h1 class="modal-header">We ❤️ Your Data!</h1>
+            <h3 class="modal-text">We have a strict policy on tracking and spamming: we'll definitely track you, and we'll definitely spam
+                you. To use this site, enter your name and email address and accept our ridiculous terms and conditions.
+            </h3>
+            <form class="modal-form" id="modal-form">
+                <input type="text" name="fullName" placeholder="Enter you full name" aria-label="Full name" required>
+                <input type="email" name="email" placeholder="Enter your email" aria-label="Email" required>
+
+                <div id="modal-choice-btns">
+                    <button class="modal-submit-btn">Accept</button>
+                    <button class="modal-submit-btn" id="decline-btn">Decline</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>

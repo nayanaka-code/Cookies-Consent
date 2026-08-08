@@ -1,0 +1,187 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto Condensed", sans-serif;
+    color: #222;
+}
+
+/* Thypography */
+
+h1 {
+    margin: 0 0 10px 0;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 60px;
+}
+
+.main-sub-heading {
+    font-size: 30px;
+    margin: 8px 0 10px 0;
+}
+
+.modal-header {
+    font-size: 30px;
+    margin: 0;
+}
+
+.modal-text {
+    margin-top: 0;
+    text-align: justify;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+ul {
+    list-style: none;
+    padding: 5px 0 0 0;
+}
+
+li {
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.main-paragraph {
+    font-size: 18px;
+}
+
+.main-list-item-1 {
+    background-color: #E5FDEA;
+}
+
+.main-list-item-2 {
+    background-color: #FCFDD6;
+}
+
+.main-list-item-3 {
+    background-color: #E5F9FE;
+}
+
+.main-list-item-4 {
+    background-color: #FCF1FE;
+}
+
+/* Layout */
+
+main {
+    width: 400px;
+    margin: 0 auto;
+}
+
+.main-img {
+    width: 100%;
+}
+
+/* Modal */
+
+.modal {
+    display: none;
+    width: 350px;
+    height: 430px;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 6px 2px #666;
+    background-color: #212529;
+    color: whitesmoke;
+}
+
+.modal-close-btn-container {
+    text-align: right;
+    margin: 8px;
+    margin: 0;
+}
+
+.modal-close-btn {
+    background-color: transparent;
+    border: 1px solid transparent;
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+}
+
+.modal-close-btn:hover,
+.modal-close-btn:active {
+    color: red;
+    cursor: pointer;
+}
+
+.modal-close-btn:disabled {
+    color: whitesmoke;
+    opacity: 0.2;
+    cursor: not-allowed;
+}
+
+.modal-form.input {
+    padding: 115px;
+}
+
+#modal-choice-btns {
+    margin-top: 8px;
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+}
+
+.modal-submit-btn {
+    padding: 8px 12px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+
+.modal-choice-reverse-btns {
+    flex-direction: row-reverse;
+    margin: 30px;
+}
+
+
+/* After Sumbiting Form */
+.modal-inner-loading {
+    text-align: center;
+}
+
+.loading {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.modal-pirate-gif {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.modal-display-name {
+    text-align: center;
+}
+
+.modal-display-name{
+    text-align: center;
+}
+
+/* text input */
+
+input {
+    margin: 0 0 5px 0;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+
+
